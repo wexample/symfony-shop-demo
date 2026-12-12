@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-shop-demo",
-  "version": "1.0.50",
+  "version": "1.0.51",
   "type": "library",
   "license": "MIT",
   "description": "A demo of symfony-shop-ds: a small catalogue bought through the purchase tunnel and a provider pretended",
@@ -23,12 +23,12 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=34.0.0",
-    "wexample/symfony-design-system": ">=58.0.0",
+    "wexample/symfony-loader": ">=35.0.0",
+    "wexample/symfony-design-system": ">=59.0.0",
     "wexample/symfony-shop": ">=7.0.0",
     "wexample/symfony-shop-ds": ">=4.0.0",
     "wexample/symfony-payment-demo": ">=2.1.5",
-    "wexample/symfony-user": ">=26.0.0",
+    "wexample/symfony-user": ">=27.0.0",
     "wexample/symfony-user-demo": ">=8.0.3"
   },
   "require-dev": {
