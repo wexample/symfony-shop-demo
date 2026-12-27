@@ -1,6 +1,6 @@
 # symfony-shop-demo
 
-Version: 2.0.0
+Version: 2.0.1
 
 A demo of symfony-shop-ds: a small catalogue bought through the purchase tunnel and a provider pretended
 
