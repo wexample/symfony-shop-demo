@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-shop-demo",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "type": "library",
   "license": "MIT",
   "description": "A demo of symfony-shop-ds: a small catalogue bought through the purchase tunnel and a provider pretended",
@@ -28,7 +28,7 @@
     "wexample/symfony-shop": ">=8.0.0",
     "wexample/symfony-shop-ds": ">=5.0.0",
     "wexample/symfony-payment-demo": ">=3.0.0",
-    "wexample/symfony-user": ">=30.0.0",
+    "wexample/symfony-user": ">=31.0.0",
     "wexample/symfony-user-demo": ">=9.0.0"
   },
   "require-dev": {
